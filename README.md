@@ -8,10 +8,11 @@
 
 | 平台 | 下载 |
 | --- | --- |
-| macOS 13 及以上 · Apple 芯片和 Intel | [macOS 通用版 1.8.2 · DMG](https://github.com/simple0926/antigravity-proxy-assistant/releases/download/v0.1.0-preview.1/AntigravityProxyAssistant-macOS-universal-1.8.2.dmg) |
+| macOS 13 及以上 · Apple 芯片（M 系列） | [Apple 芯片版 · DMG](https://github.com/simple0926/antigravity-proxy-assistant/releases/download/v0.1.0-preview.1/AntigravityProxyAssistant-macOS-Apple-Silicon-arm64-1.8.2.dmg) |
+| macOS 13 及以上 · Intel 处理器 | [Intel 芯片版 · DMG](https://github.com/simple0926/antigravity-proxy-assistant/releases/download/v0.1.0-preview.1/AntigravityProxyAssistant-macOS-Intel-x64-1.8.2.dmg) |
 | Windows 10 / 11 · Intel 和 AMD | [Windows x64 · EXE](https://github.com/simple0926/antigravity-proxy-assistant/releases/download/v0.1.0-preview.1/AntigravityProxyAssistant-Windows-x64.exe) |
 | Windows on ARM | [Windows ARM64 · EXE](https://github.com/simple0926/antigravity-proxy-assistant/releases/download/v0.1.0-preview.1/AntigravityProxyAssistant-Windows-arm64.exe) |
 
 [使用说明和操作截图](./使用说明.md)
 
-macOS 包已通过双架构构建和签名完整性检查，采用临时签名，尚未通过 Apple 公证。Windows 两个安装包均已通过打包检查，程序未签名，Windows 真机运行待验证。
+两个 macOS DMG 均通过挂载、芯片架构和签名完整性检查。应用采用临时签名，尚未通过 Apple 公证。Windows 两个安装包均已通过打包检查，程序未签名，Windows 真机运行待验证。
