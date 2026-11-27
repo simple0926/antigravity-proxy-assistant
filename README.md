@@ -8,9 +8,9 @@
 
 | 平台 | 下载 |
 | --- | --- |
-| macOS 13 及以上 · Apple 芯片和 Intel | [macOS 通用版 1.8.2](https://github.com/simple0926/antigravity-proxy-assistant/releases/download/v0.1.0-preview.1/AntigravityProxyAssistant-macOS-universal-1.8.2.zip) |
-| Windows 10 / 11 · Intel 和 AMD | [Windows x64](https://github.com/simple0926/antigravity-proxy-assistant/releases/download/v0.1.0-preview.1/AntigravityProxyAssistant-Windows-x64.zip) |
-| Windows on ARM | [Windows ARM64](https://github.com/simple0926/antigravity-proxy-assistant/releases/download/v0.1.0-preview.1/AntigravityProxyAssistant-Windows-arm64.zip) |
+| macOS 13 及以上 · Apple 芯片和 Intel | [macOS 通用版 1.8.2 · DMG](https://github.com/simple0926/antigravity-proxy-assistant/releases/download/v0.1.0-preview.1/AntigravityProxyAssistant-macOS-universal-1.8.2.dmg) |
+| Windows 10 / 11 · Intel 和 AMD | [Windows x64 · EXE](https://github.com/simple0926/antigravity-proxy-assistant/releases/download/v0.1.0-preview.1/AntigravityProxyAssistant-Windows-x64.exe) |
+| Windows on ARM | [Windows ARM64 · EXE](https://github.com/simple0926/antigravity-proxy-assistant/releases/download/v0.1.0-preview.1/AntigravityProxyAssistant-Windows-arm64.exe) |
 
 [使用说明和操作截图](./使用说明.md)
 
