@@ -1,11 +1,17 @@
-# Antigravity 代理助手 · Windows
+# Antigravity 代理助手 · Windows / macOS
 
-独立开发的 Antigravity 桌面代理助手。自动检测系统代理、验证和切换备用节点，并在 Windows 托盘显示延迟。
+独立开发的非官方助手。启动时检测系统代理和备用入口。当前节点连续断线或收到地区拒绝时，自动验证并切换备用节点。菜单栏或托盘显示连接状态和 Google API 延迟。
 
 ## 下载
 
-[Windows 便携版 v0.1.0 预览](https://github.com/simple0926/antigravity-proxy-assistant/releases/tag/v0.1.0-preview.1) 提供 x64（Intel / AMD）和 ARM64 两种 ZIP 包，适用于 Windows 10 / 11。
+[查看公开预览版和所有下载](https://github.com/simple0926/antigravity-proxy-assistant/releases/tag/v0.1.0-preview.1)
 
-解压后双击 `Antigravity 代理助手.exe`。需要 Antigravity 桌面版，以及登录同一 Google 账号的[官方 Antigravity CLI](https://antigravity.google/docs/getting-started?tab=cli)。各包附带使用说明。
+| 平台 | 下载 |
+| --- | --- |
+| macOS 13 及以上 · Apple 芯片和 Intel | [macOS 通用版 1.8.2](https://github.com/simple0926/antigravity-proxy-assistant/releases/download/v0.1.0-preview.1/AntigravityProxyAssistant-macOS-universal-1.8.2.zip) |
+| Windows 10 / 11 · Intel 和 AMD | [Windows x64](https://github.com/simple0926/antigravity-proxy-assistant/releases/download/v0.1.0-preview.1/AntigravityProxyAssistant-Windows-x64.zip) |
+| Windows on ARM | [Windows ARM64](https://github.com/simple0926/antigravity-proxy-assistant/releases/download/v0.1.0-preview.1/AntigravityProxyAssistant-Windows-arm64.zip) |
 
-两个架构均已通过打包检查。Windows 真机运行待验证，程序未签名。
+[使用说明和操作截图](./使用说明.md)
+
+macOS 包已通过双架构构建和签名完整性检查，采用临时签名，尚未通过 Apple 公证。Windows 两个安装包均已通过打包检查，程序未签名，Windows 真机运行待验证。
